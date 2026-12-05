@@ -1,3 +1,6 @@
+Aquí tienes el HTML limpio, sin el botón de empaquetado ni el código asociado, dejando únicamente las referencias directas a las imágenes en la misma carpeta:
+
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -244,15 +247,9 @@
       padding: 12px 28px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      justify-content: center;
+      gap: 16px;
       z-index: 100;
-    }
-
-    .controls-group {
-      display: flex;
-      align-items: center;
-      gap: 10px;
     }
 
     button {
@@ -266,7 +263,6 @@
       cursor: pointer;
     }
 
-    button.secondary { background: #334155; }
     button:hover { opacity: 0.92; }
 
     @media (max-width: 900px) {
@@ -311,7 +307,7 @@
           </div>
         </div>
         <div class="img-box">
-          <img data-key="hero" src="hero.png" alt="Portada Sweet Dog Asunción" />
+          <img src="hero.png" alt="Portada Sweet Dog Asunción" />
         </div>
       </div>
     </div>
@@ -348,7 +344,7 @@
       </div>
     </div>
     <div class="slide-footer">
-      <span>Recomendaciones Empleadas</span>
+      <span>Parte 1: Recomendaciones Empleadas</span>
       <span>Brand Book Sweet Dog</span>
     </div>
   </section>
@@ -374,7 +370,7 @@
           <h3>Uso del Emblema (Área de Protección ≥ 40 px)</h3>
           <p style="font-size:0.92rem; color:var(--text-muted);">El isotipo ilustrado del perro y el gato se ubica en el encabezado respetando un margen limpio mínimo de 40 px por lado para mantener su legibilidad sin distorsión.</p>
           <div class="logo-safe">
-            <img data-key="logo" src="Logo.png" alt="Logo Sweet Dog" />
+            <img src="Logo.png" alt="Logo Sweet Dog" />
           </div>
         </div>
       </div>
@@ -442,7 +438,7 @@
           </ul>
         </div>
         <div class="img-box contain">
-          <img data-key="alianza" src="alianza.png" alt="Alianza Sweet Dog y Medical Pröpet" />
+          <img src="alianza.png" alt="Alianza Sweet Dog y Medical Pröpet" />
         </div>
       </div>
     </div>
@@ -543,7 +539,7 @@
           </ul>
         </div>
         <div class="img-box">
-          <img data-key="shop" src="shop.png" alt="Pet Shop y Farmacia Sweet Dog" />
+          <img src="shop.png" alt="Pet Shop y Farmacia Sweet Dog" />
         </div>
       </div>
     </div>
@@ -564,27 +560,27 @@
       <p class="lead">Exposición transparente del personal local para afianzar el vínculo afectivo y la confianza de la comunidad de Asunción.</p>
       <div class="grid-5">
         <div class="team-card">
-          <img data-key="nayelimendoza" src="NayeliMendoza.jpeg" alt="Nayeli Mendoza" />
+          <img src="NayeliMendoza.jpeg" alt="Nayeli Mendoza" />
           <h3>Nayeli Mendoza</h3>
           <p>Recepcionista</p>
         </div>
         <div class="team-card">
-          <img data-key="patriciajara" src="PatriciaJara.jpeg" alt="Patricia Jara" />
+          <img src="PatriciaJara.jpeg" alt="Patricia Jara" />
           <h3>Patricia Jara</h3>
           <p>Doctora y Veterinaria</p>
         </div>
         <div class="team-card">
-          <img data-key="josevera" src="JoseVera.jpeg" alt="José Vera" />
+          <img src="JoseVera.jpeg" alt="José Vera" />
           <h3>José Vera</h3>
           <p>Peluquero y Bañador</p>
         </div>
         <div class="team-card">
-          <img data-key="crescenciasamaniego" src="CrescenciaSamaniego.jpeg" alt="Crescencia Samaniego" />
+          <img src="CrescenciaSamaniego.jpeg" alt="Crescencia Samaniego" />
           <h3>Crescencia Samaniego</h3>
           <p>Peluquera y Bañadora</p>
         </div>
         <div class="team-card">
-          <img data-key="hectorortiz" src="HectorOrtiz.jpeg" alt="Hector Ortiz" />
+          <img src="HectorOrtiz.jpeg" alt="Hector Ortiz" />
           <h3>Hector Ortiz</h3>
           <p>Chofer de Transporte Especializado</p>
         </div>
@@ -616,7 +612,7 @@
           </ul>
         </div>
         <div class="img-box">
-          <img data-key="map" src="map.png" alt="Mapa Av. Perú 235, Asunción" />
+          <img src="map.png" alt="Mapa Av. Perú 235, Asunción" />
         </div>
       </div>
     </div>
@@ -629,15 +625,9 @@
 </main>
 
 <nav class="controls">
-  <div class="controls-group">
-    <button id="prevBtn" type="button">← Anterior</button>
-    <span id="counter">1 / 10</span>
-    <button id="nextBtn" type="button">Siguiente →</button>
-  </div>
-  <div class="controls-group">
-    <input id="filePicker" type="file" multiple accept="image/*" style="display:none;" />
-    <button id="packBtn" class="secondary" type="button">Incrustar fotos y descargar 1 HTML</button>
-  </div>
+  <button id="prevBtn" type="button">← Anterior</button>
+  <span id="counter">1 / 10</span>
+  <button id="nextBtn" type="button">Siguiente →</button>
 </nav>
 
 <script>
@@ -648,65 +638,18 @@
   function showSlide(index) {
     current = Math.max(0, Math.min(slides.length - 1, index));
     slides.forEach((s, i) => s.classList.toggle('active', i === current));
-    if (counter) counter.textContent = `${current + 1} / ${slides.length}`;
+    counter.textContent = `${current + 1} / ${slides.length}`;
   }
 
-  const prevBtn = document.getElementById('prevBtn');
-  const nextBtn = document.getElementById('nextBtn');
-  if (prevBtn) prevBtn.addEventListener('click', () => showSlide(current - 1));
-  if (nextBtn) nextBtn.addEventListener('click', () => showSlide(current + 1));
+  document.getElementById('prevBtn').addEventListener('click', () => showSlide(current - 1));
+  document.getElementById('nextBtn').addEventListener('click', () => showSlide(current + 1));
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowRight') showSlide(current + 1);
     if (e.key === 'ArrowLeft') showSlide(current - 1);
   });
-
-  const packBtn = document.getElementById('packBtn');
-  const filePicker = document.getElementById('filePicker');
-
-  if (packBtn && filePicker) {
-    packBtn.addEventListener('click', () => filePicker.click());
-
-    filePicker.addEventListener('change', async (e) => {
-      const files = Array.from(e.target.files);
-      if (!files.length) return;
-
-      const fileMap = {};
-      await Promise.all(files.map(file => new Promise((resolve) => {
-        const reader = new FileReader();
-        reader.onload = () => {
-          const baseName = file.name.replace(/\.[^/.]+$/, '').toLowerCase().replace(/[^a-z0-9]/g, '');
-          fileMap[baseName] = reader.result;
-          resolve();
-        };
-        reader.readAsDataURL(file);
-      })));
-
-      let matched = 0;
-      document.querySelectorAll('img[data-key]').forEach(img => {
-        const key = img.getAttribute('data-key').toLowerCase();
-        if (fileMap[key]) {
-          img.src = fileMap[key];
-          matched++;
-        }
-      });
-
-      const clone = document.documentElement.cloneNode(true);
-      const cPack = clone.querySelector('#packBtn');
-      const cPicker = clone.querySelector('#filePicker');
-      if (cPack) cPack.remove();
-      if (cPicker) cPicker.remove();
-
-      const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = 'SweetDog-Presentacion-Final.html';
-      a.click();
-      URL.revokeObjectURL(a.href);
-
-      alert(`Listo: se incrustaron ${matched} imágenes y se descargó SweetDog-Presentacion-Final.html.`);
-    });
-  }
 </script>
 </body>
 </html>
+
+```
