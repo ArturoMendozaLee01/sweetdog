@@ -18,7 +18,11 @@
       --border: #E2E8F0;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     body {
       font-family: 'Inter', sans-serif;
@@ -76,6 +80,7 @@
       font-size: 0.85rem;
       font-weight: 600;
       color: var(--text-muted);
+      flex-shrink: 0;
     }
 
     h1 { font-size: 2.5rem; margin-bottom: 12px; }
@@ -90,27 +95,31 @@
 
     .grid-2 {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
       gap: 28px;
       align-items: center;
     }
 
     .grid-2-equal {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 22px;
     }
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
     }
 
     .grid-5 {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 14px;
+    }
+
+    .grid-2 > *, .grid-2-equal > *, .grid-3 > *, .grid-5 > * {
+      min-width: 0;
     }
 
     .card {
@@ -145,7 +154,7 @@
 
     .swatches {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 12px;
       margin-top: 12px;
     }
@@ -168,10 +177,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      width: 100%;
     }
 
     .img-box img {
       width: 100%;
+      max-width: 100%;
+      height: auto;
       max-height: 360px;
       object-fit: cover;
       display: block;
@@ -196,7 +208,9 @@
 
     .logo-safe img {
       max-height: 110px;
+      max-width: 100%;
       width: auto;
+      height: auto;
       display: block;
     }
 
@@ -230,6 +244,7 @@
       border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
+      gap: 12px;
       font-size: 0.82rem;
       color: var(--text-muted);
     }
@@ -250,6 +265,7 @@
     }
 
     button {
+      font-family: inherit;
       background: var(--jade-green);
       color: var(--pure-white);
       border: none;
@@ -264,19 +280,30 @@
 
     @media (max-width: 900px) {
       .grid-2, .grid-2-equal, .grid-3 { grid-template-columns: 1fr; }
-      .grid-5 { grid-template-columns: repeat(2, 1fr); }
+      .grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .slide { padding: 28px 22px; min-height: auto; }
     }
 
     @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
       body { background: var(--pure-white); }
       .deck { padding: 0; max-width: none; }
       .slide {
-        display: flex !important;
+        display: block !important;
         box-shadow: none;
         border-radius: 0;
+        min-height: auto;
+        padding: 28px 32px;
+        break-after: page;
         page-break-after: always;
-        min-height: 95vh;
+        break-inside: avoid;
+      }
+      .slide:last-child {
+        break-after: auto;
+        page-break-after: auto;
       }
       .controls { display: none !important; }
     }
@@ -642,8 +669,13 @@
   document.getElementById('nextBtn').addEventListener('click', () => showSlide(current + 1));
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowRight') showSlide(current + 1);
-    if (e.key === 'ArrowLeft') showSlide(current - 1);
+    if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      showSlide(current + 1);
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      showSlide(current - 1);
+    }
   });
 </script>
 </body>
