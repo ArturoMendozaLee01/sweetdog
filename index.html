@@ -2,926 +2,711 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Sweet Dog – Clínica Veterinaria en Asunción</title>
-  <meta name="description" content="Clínica veterinaria Sweet Dog en Asunción, Paraguay. Consultas médicas, especialidades, odontología, oftalmología, análisis clínicos, peluquería canina, guardería, transporte especializado, pet shop y farmacia veterinaria." />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#1E3A8A" />
-
-  <!-- Open Graph / Redes Sociales -->
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="es_PY" />
-  <meta property="og:site_name" content="Sweet Dog Clínica Veterinaria" />
-  <meta property="og:title" content="Sweet Dog – Clínica Veterinaria en Asunción" />
-  <meta property="og:description" content="Donde tu mascota es parte de la familia. Atención médica experta, especialidades, análisis clínicos, peluquería, guardería y pet shop en Av. Perú 235, Asunción." />
-  <meta property="og:image" content="./Logo.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sweet Dog – Clínica Veterinaria en Asunción" />
-  <meta name="twitter:description" content="Donde tu mascota es parte de la familia. Clínica veterinaria en Av. Perú 235, Asunción, Paraguay." />
-
-  <!-- Favicon -->
-  <link rel="icon" href="./icono.ico" type="image/x-icon" />
-  <link rel="shortcut icon" href="./icono.ico" type="image/x-icon" />
-
-  <!-- Fonts -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Dog Asunción — Estrategia Digital, Branding y Rediseño Web</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            navy: { DEFAULT: '#1E3A8A', dark: '#172C6B', soft: '#E8EDF8' },
-            mint: { DEFAULT: '#10B981', dark: '#047857', soft: '#E7F8F1' },
-            gold: { DEFAULT: '#F59E0B', dark: '#D98A06' },
-            slate: { bg: '#F8FAFC' },
-            ink: '#0F172A',
-            muted: '#475569',
-          },
-          fontFamily: {
-            display: ['Nunito', 'sans-serif'],
-            sans: ['Inter', 'sans-serif'],
-          },
-        },
-      },
-    };
-  </script>
-
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
-
-  <!-- Datos estructurados Schema.org para SEO en Google -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "VeterinaryCare",
-      "name": "Sweet Dog Clínica Veterinaria",
-      "description": "Clínica veterinaria y centro de cuidado de mascotas en Asunción, Paraguay. Consultas médicas, especialidades, odontología, oftalmología, análisis clínicos, peluquería, guardería y pet shop.",
-      "logo": "./Logo.png",
-      "image": "./hero.png",
-      "telephone": "+595981550665",
-      "hasMap": "https://maps.google.com/?q=Av.+Peru+235+Asuncion+Paraguay",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Av. Perú 235 entre Río de Janeiro y José Berges",
-        "addressLocality": "Asunción",
-        "addressCountry": "PY"
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          "opens": "07:30",
-          "closes": "17:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "08:00",
-          "closes": "12:00"
-        }
-      ],
-      "sameAs": [
-        "https://www.instagram.com/veterinariasweetdog",
-        "https://www.facebook.com/SweetDog.py"
-      ]
-    }
-  </script>
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
   <style>
-    html { scroll-behavior: smooth; max-width: 100%; overflow-x: clip; }
-    body { -webkit-font-smoothing: antialiased; max-width: 100%; overflow-x: clip; }
-    .hero-fade {
-      background: linear-gradient(
-        90deg,
-        #F8FAFC 0%,
-        rgba(248, 250, 252, 0.96) 32%,
-        rgba(248, 250, 252, 0.55) 55%,
-        rgba(248, 250, 252, 0) 75%
-      );
+    :root {
+      --twilight-blue: #1E3A8A;
+      --jade-green: #10B981;
+      --snow-white: #F8FAFC;
+      --pure-white: #FFFFFF;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
     }
-    @media (max-width: 767px) {
-      .hero-fade {
-        background: linear-gradient(
-          180deg,
-          rgba(248, 250, 252, 0.15) 0%,
-          rgba(248, 250, 252, 0.9) 55%,
-          #F8FAFC 100%
-        );
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #E2E8F0;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Nunito', sans-serif;
+      color: var(--twilight-blue);
+      line-height: 1.2;
+    }
+
+    .deck {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 24px 88px;
+    }
+
+    .slide {
+      display: none;
+      background: var(--pure-white);
+      border-radius: 18px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      padding: 44px 52px;
+      min-height: 640px;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 6px solid var(--twilight-blue);
+    }
+
+    .slide.active { display: flex; }
+
+    .slide-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      gap: 16px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.14);
+      color: #065F46;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.3px;
+    }
+
+    .slide-num {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    h1 { font-size: 2.5rem; margin-bottom: 12px; }
+    h2 { font-size: 1.85rem; margin-bottom: 18px; }
+    h3 { font-size: 1.1rem; margin-bottom: 8px; }
+
+    .lead {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .grid-2-equal {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .grid-5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--snow-white);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--jade-green);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .card.blue { border-left-color: var(--twilight-blue); }
+
+    .metric {
+      background: var(--snow-white);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--jade-green);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .metric.blue { border-top-color: var(--twilight-blue); }
+    .metric strong {
+      display: block;
+      font-family: 'Nunito', sans-serif;
+      font-size: 1.65rem;
+      color: var(--twilight-blue);
+    }
+
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; font-size: 0.95rem; }
+
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .swatch {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--pure-white);
+    }
+
+    .swatch-bar { height: 42px; }
+    .swatch-meta { padding: 8px 10px; font-size: 0.82rem; }
+
+    .img-box {
+      background: var(--snow-white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .img-box img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .img-box.contain img {
+      object-fit: contain;
+      background: var(--pure-white);
+      padding: 20px;
+    }
+
+    .logo-safe {
+      padding: 40px;
+      background: var(--pure-white);
+      border: 1px dashed var(--jade-green);
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .logo-safe img {
+      max-height: 110px;
+      width: auto;
+      display: block;
+    }
+
+    .team-card {
+      background: var(--snow-white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .team-card img {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background: #E2E8F0;
+      display: block;
+    }
+
+    .team-card p {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    .slide-footer {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .controls {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--twilight-blue);
+      color: var(--pure-white);
+      padding: 12px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 100;
+    }
+
+    .controls-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    button {
+      background: var(--jade-green);
+      color: var(--pure-white);
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    button.secondary { background: #334155; }
+    button:hover { opacity: 0.92; }
+
+    @media (max-width: 900px) {
+      .grid-2, .grid-2-equal, .grid-3 { grid-template-columns: 1fr; }
+      .grid-5 { grid-template-columns: repeat(2, 1fr); }
+      .slide { padding: 28px 22px; min-height: auto; }
+    }
+
+    @media print {
+      body { background: var(--pure-white); }
+      .deck { padding: 0; max-width: none; }
+      .slide {
+        display: flex !important;
+        box-shadow: none;
+        border-radius: 0;
+        page-break-after: always;
+        min-height: 95vh;
       }
-    }
-    [data-lucide] { stroke-width: 2; }
-    a, button, .touch-card { -webkit-tap-highlight-color: transparent; }
-    .touch-card.is-touched {
-      transform: translateY(-0.125rem);
-      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      .controls { display: none !important; }
     }
   </style>
 </head>
-<body class="bg-slate-bg font-sans text-ink" ontouchstart="">
+<body>
 
-  <!-- Header -->
-  <header class="sticky top-0 z-40 bg-navy text-white shadow-md">
-    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-      <a href="#inicio" class="flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60 rounded-full" aria-label="Sweet Dog – Inicio">
-        <img
-          src="./Logo.png"
-          alt="Logo de Sweet Dog Clínica Veterinaria"
-          width="48"
-          height="48"
-          class="h-12 w-12 shrink-0 rounded-full bg-white object-contain p-0.5"
-        />
-        <span class="leading-tight text-white">
-          <span class="block font-display text-xl font-extrabold text-white">Sweet Dog</span>
-          <span class="block text-[11px] font-medium uppercase tracking-wider text-white">Clínica Veterinaria</span>
-        </span>
-      </a>
-    </div>
-  </header>
+<main class="deck">
 
-  <main>
-    <!-- Hero -->
-    <section id="inicio" class="relative isolate overflow-hidden">
-      <img
-        src="./hero.png"
-        alt="Veterinaria de Sweet Dog abrazando con cariño a un golden retriever en la clínica"
-        width="1376"
-        height="768"
-        fetchpriority="high"
-        decoding="async"
-        class="absolute inset-0 -z-20 h-full w-full object-cover object-[70%_center]"
-      />
-      <div class="hero-fade absolute inset-0 -z-10" aria-hidden="true"></div>
-      <div class="mx-auto flex min-h-[560px] max-w-7xl items-end px-4 pb-14 pt-56 sm:px-6 md:min-h-[620px] md:items-center md:py-24">
-        <div class="w-full max-w-xl">
-          <h1 class="text-balance font-display text-4xl font-black leading-[1.05] text-navy sm:text-5xl lg:text-6xl">
-            Donde tu mascota es parte de la familia
-          </h1>
-          <p class="mt-5 max-w-md text-pretty text-lg leading-relaxed text-muted">
-            Cuidamos de ellos con atención médica experta y amor.
-          </p>
-          <div class="mt-8 flex flex-wrap justify-center gap-3">
-            <a
-              href="#servicios"
-              class="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 font-semibold text-navy ring-1 ring-navy/15 transition hover:ring-navy/40 active:ring-navy/40 focus:outline-none focus-visible:ring-4 focus-visible:ring-navy/25"
-            >
-              Ver servicios
-            </a>
-          </div>
-          <dl class="mt-10 grid max-w-md grid-cols-3 gap-4">
-            <div>
-              <dt class="text-xs text-muted">Pacientes felices</dt>
-              <dd class="font-display text-2xl font-extrabold text-navy">+5.000</dd>
-            </div>
-            <div class="flex flex-col items-center text-center">
-              <dt class="text-xs text-muted">Especialidades</dt>
-              <dd class="font-display text-2xl font-extrabold text-navy">9</dd>
-            </div>
-            <div>
-              <dt class="text-xs text-muted">Calificación</dt>
-              <dd class="flex items-center gap-1 font-display text-2xl font-extrabold text-navy">
-                4,9 <i data-lucide="star" class="h-4 w-4 fill-gold text-gold" aria-hidden="true"></i>
-              </dd>
-            </div>
-          </dl>
-        </div>
+  <!-- Diapositiva 1: Portada -->
+  <section class="slide active">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Informe de Estrategia Digital, Branding y Rediseño Web</span>
+        <span class="slide-num">01 / 10</span>
       </div>
-    </section>
-
-    <!-- Alliance banner -->
-    <section aria-labelledby="alianza-title" class="bg-navy py-16 text-white sm:py-20">
-      <div class="mx-auto flex max-w-5xl flex-col items-center gap-6 px-4 text-center sm:px-6">
-        <span class="inline-flex items-center gap-1.5 rounded-full bg-mint-soft px-3 py-1 text-xs font-bold uppercase tracking-wide text-mint-dark">
-          <span class="h-1.5 w-1.5 rounded-full bg-mint" aria-hidden="true"></span> Alianza estratégica
-        </span>
-
-        <div class="flex flex-col items-center gap-3 sm:flex-row">
-          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/20">
-            <i data-lucide="shield-check" class="h-6 w-6 text-mint" aria-hidden="true"></i>
-          </span>
-          <h2 id="alianza-title" class="text-balance font-display text-3xl font-extrabold sm:text-4xl">
-            Sweet Dog <span class="text-mint">×</span> Medical Pröpet
-          </h2>
-        </div>
-
-        <p class="max-w-2xl text-pretty text-base leading-relaxed text-blue-100 sm:text-lg">
-          Atención médica veterinaria directa <strong class="font-semibold text-white">sin desembolso</strong> para afiliados. Consulta tu cobertura.
-        </p>
-
-        <div class="flex flex-wrap items-center justify-center">
-          <a
-            href="tel:+595976222300"
-            class="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-navy transition hover:bg-mint-soft active:bg-mint-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-white/40"
-          >
-            Consultar cobertura
-            <i data-lucide="phone" class="h-4 w-4" aria-hidden="true"></i>
-          </a>
-          <!-- Alternativa para redirigir a Instagram de Medical Pröpet:
-          <a
-            href="https://www.instagram.com/medicalpropet.py"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-navy transition hover:bg-mint-soft active:bg-mint-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-white/40"
-          >
-            Consultar cobertura
-            <i data-lucide="arrow-up-right" class="h-4 w-4" aria-hidden="true"></i>
-          </a>
-          -->
-        </div>
-
-        <div class="mt-2 w-full max-w-[280px] sm:max-w-[320px] overflow-hidden rounded-2xl bg-white/10 p-1.5 shadow-lg ring-1 ring-white/15">
-          <img
-            src="./alianza.png"
-            alt="Alianza Sweet Dog y Medical Pröpet medicina prepaga para mascotas"
-            width="416"
-            height="518"
-            loading="lazy"
-            decoding="async"
-            class="block h-auto w-full rounded-xl object-contain"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- Services bento -->
-    <section id="servicios" aria-labelledby="servicios-title" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24">
-      <div class="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-        <div class="max-w-2xl">
-          <p class="text-base font-bold uppercase tracking-wider text-mint-dark sm:text-lg">Nuestros servicios</p>
-          <h2 id="servicios-title" class="mt-2 text-balance font-display text-3xl font-extrabold text-navy sm:text-4xl">
-            Todo lo que tu mascota necesita, en un solo lugar
-          </h2>
-        </div>
-        <p class="max-w-sm text-muted">
-          Medicina de calidad, estética y cuidado diario con un equipo que conoce a cada paciente por su nombre.
-        </p>
-      </div>
-
-      <div class="grid gap-5 md:grid-cols-3">
-        <!-- Consultas (featured) -->
-        <article class="group relative flex flex-col justify-between overflow-hidden rounded-3xl bg-navy p-8 text-white md:col-span-2 md:row-span-1 md:items-center md:justify-center md:text-center">
-          <div class="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-mint/20 blur-2xl" aria-hidden="true"></div>
-          <div class="relative flex flex-col md:items-center">
-            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-white">
-              <i data-lucide="stethoscope" class="h-6 w-6" aria-hidden="true"></i>
-            </span>
-            <h3 class="mt-6 font-display text-2xl font-extrabold">Consultas Médicas &amp; Especialidades</h3>
-            <p class="mt-2 max-w-lg text-blue-100 md:mx-auto">
-              Medicina general, vacunación y especialidades como <strong class="font-semibold text-white">Neurología</strong>, con seguimiento personalizado de cada paciente.
-            </p>
-          </div>
-          <div class="relative mt-6 flex flex-wrap justify-center gap-2">
-            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/20">Neurología</span>
-            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium ring-1 ring-white/20">Vacunación</span>
-            <span class="inline-flex items-center gap-1.5 rounded-full bg-gold px-3 py-1 text-xs font-bold text-ink">
-              <i data-lucide="clock" class="h-3.5 w-3.5" aria-hidden="true"></i> Próximamente: Hospital 24/7
-            </span>
-          </div>
-        </article>
-
-        <!-- Análisis -->
-        <article class="touch-card flex flex-col rounded-3xl bg-white p-8 ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-lg active:-translate-y-0.5 active:shadow-lg md:row-span-2">
-          <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-soft text-mint-dark">
-            <i data-lucide="microscope" class="h-6 w-6" aria-hidden="true"></i>
-          </span>
-          <h3 class="mt-6 font-display text-xl font-extrabold text-navy">Análisis Clínicos &amp; Diagnóstico</h3>
-          <p class="mt-2 text-muted">Laboratorio propio con resultados rápidos para decisiones médicas a tiempo.</p>
-          <ul class="mt-6 space-y-3 text-sm text-ink">
-            <li class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-mint" aria-hidden="true"></i>Hemogramas y bioquímica
-            </li>
-            <li class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-mint" aria-hidden="true"></i>Ecografía y radiología
-            </li>
-            <li class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-mint" aria-hidden="true"></i>Análisis de orina y heces
-            </li>
-            <li class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-mint" aria-hidden="true"></i>Test rápidos de enfermedades
-            </li>
-          </ul>
-          <div class="mt-auto pt-8">
-            <div class="rounded-2xl bg-slate-bg p-4">
-              <p class="text-xs text-muted">Tiempo promedio de resultados</p>
-              <p class="font-display text-2xl font-extrabold text-navy">&lt; 2 hrs</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Peluquería -->
-        <article class="touch-card rounded-3xl bg-white p-8 text-center ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-lg active:-translate-y-0.5 active:shadow-lg md:text-left">
-          <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-soft text-mint-dark">
-            <i data-lucide="scissors" class="h-6 w-6" aria-hidden="true"></i>
-          </span>
-          <h3 class="mt-6 font-display text-xl font-extrabold text-navy">Peluquería &amp; Estética Canina</h3>
-          <p class="mt-2 text-muted">Baños medicados, cortes de raza y cuidado de piel y pelaje.</p>
-        </article>
-
-        <!-- Guardería -->
-        <article class="touch-card rounded-3xl bg-mint-soft p-8 text-center ring-1 ring-mint/20 transition hover:-translate-y-0.5 hover:shadow-lg active:-translate-y-0.5 active:shadow-lg md:text-left">
-          <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-mint-dark">
-            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 16V8a2 2 0 0 1 2-2h9.5a2 2 0 0 1 1.7.95L18.5 11H20a2 2 0 0 1 2 2v3h-3" />
-              <path d="M14 6v5h4.5" />
-              <path d="M9 16h6" />
-              <path d="M3 16h2" />
-              <circle cx="7" cy="16.5" r="2" />
-              <circle cx="17" cy="16.5" r="2" />
-            </svg>
-          </span>
-          <h3 class="mt-6 font-display text-xl font-extrabold text-navy">Guardería &amp; Transporte Especializado</h3>
-          <p class="mt-2 text-muted">Estadías seguras, traslados y viajes internacionales con documentación.</p>
-        </article>
-
-        <!-- Odontología & Oftalmología -->
-        <div class="grid gap-5 sm:grid-cols-2 md:col-span-3">
-          <!-- Odontología -->
-          <article class="touch-card rounded-3xl bg-white p-8 text-center ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-lg active:-translate-y-0.5 active:shadow-lg md:text-left">
-            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-soft text-mint-dark">
-              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7.5 3C5 3 3.5 5 3.5 7.5c0 2.1.7 3.8 1.4 5.8.6 1.8 1.2 4.1 1.7 6.1.3 1.1 1.2 1.6 2 1.6.9 0 1.4-.6 1.7-1.6l.8-2.9c.2-.6.5-.9.9-.9s.7.3.9.9l.8 2.9c.3 1 .8 1.6 1.7 1.6.8 0 1.7-.5 2-1.6.5-2 1.1-4.3 1.7-6.1.7-2 1.4-3.7 1.4-5.8C20.5 5 19 3 16.5 3c-1.4 0-2.6.6-3.5 1.2-.6.4-1.4.4-2 0C10.1 3.6 8.9 3 7.5 3Z" />
-              </svg>
-            </span>
-            <h3 class="mt-6 font-display text-xl font-extrabold text-navy">Odontología</h3>
-            <p class="mt-2 text-muted">Diagnóstico, prevención y tratamiento.</p>
-          </article>
-
-          <!-- Oftalmología -->
-          <article class="touch-card rounded-3xl bg-white p-8 text-center ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-lg active:-translate-y-0.5 active:shadow-lg md:text-left">
-            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-soft text-mint-dark">
-              <i data-lucide="glasses" class="h-6 w-6" aria-hidden="true"></i>
-            </span>
-            <h3 class="mt-6 font-display text-xl font-extrabold text-navy">Oftalmología</h3>
-            <p class="mt-2 text-muted">Diagnóstico, tratamiento y cirugía oftalmológica.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pet shop & pharmacy -->
-    <section id="tienda" aria-labelledby="tienda-title" class="bg-white py-20 sm:py-24">
-      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16">
-        <div class="relative">
-          <img
-            src="./shop.png"
-            alt="Estanterías de la tienda Sweet Dog con alimentos, accesorios y productos de farmacia veterinaria"
-            width="1376"
-            height="768"
-            loading="lazy"
-            decoding="async"
-            class="aspect-[4/3] w-full rounded-3xl object-cover"
-          />
-          <div class="absolute -bottom-5 left-5 right-5 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl ring-1 ring-slate-200 sm:left-auto sm:right-6 sm:max-w-xs">
-            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-navy text-white">
-              <i data-lucide="store" class="h-5 w-5" aria-hidden="true"></i>
-            </span>
-            <p class="text-sm">
-              <span class="block font-semibold text-navy">Abierto hoy</span>
-              <span class="block text-muted">Lun a Sáb 07:30 – 17:00</span>
-              <span class="block text-muted">Dom 08:00 – 12:00</span>
-            </p>
-          </div>
-        </div>
+      <div class="grid-2">
         <div>
-          <p class="text-base font-bold uppercase tracking-wider text-mint-dark sm:text-lg">Pet Shop &amp; Farmacia</p>
-          <h2 id="tienda-title" class="mt-2 text-balance font-display text-3xl font-extrabold text-navy sm:text-4xl">
-            Alimentos, accesorios y farmacia veterinaria
-          </h2>
-          <p class="mt-4 text-muted">
-            Seleccionamos productos recomendados por nuestros veterinarios para cada etapa de vida de tu mascota.
-          </p>
-
-          <ul class="mt-8 grid gap-4 sm:grid-cols-3">
-            <li class="rounded-2xl bg-slate-bg p-5 text-center">
-              <div class="flex justify-center">
-                <i data-lucide="bone" class="h-9 w-9 text-mint-dark" aria-hidden="true"></i>
-              </div>
-              <p class="mt-3 font-semibold text-navy">Alimentos</p>
-              <p class="mt-1 text-sm text-muted">Pro Plan, Balanced y más</p>
-            </li>
-            <li class="rounded-2xl bg-slate-bg p-5 text-center">
-              <div class="flex justify-center">
-                <i data-lucide="shopping-bag" class="h-9 w-9 text-mint-dark" aria-hidden="true"></i>
-              </div>
-              <p class="mt-3 font-semibold text-navy">Accesorios</p>
-              <p class="mt-1 text-sm text-muted">Correas, camas y juguetes</p>
-            </li>
-            <li class="rounded-2xl bg-slate-bg p-5 text-center">
-              <div class="flex justify-center">
-                <i data-lucide="pill" class="h-9 w-9 text-mint-dark" aria-hidden="true"></i>
-              </div>
-              <p class="mt-3 font-semibold text-navy">Farmacia</p>
-              <p class="mt-1 text-sm text-muted">Antiparasitarios y medicación</p>
-            </li>
-          </ul>
-
-          <a
-            href="#ubicacion"
-            class="mt-8 flex items-start gap-3 rounded-2xl border border-dashed border-navy/30 bg-navy-soft p-4 text-sm text-navy transition hover:border-navy/60 hover:bg-navy/10 active:border-navy/60 active:bg-navy/10 focus:outline-none focus-visible:ring-4 focus-visible:ring-navy/20"
-          >
-            <i data-lucide="map-pin" class="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true"></i>
-            <span><strong class="block font-bold md:inline">Venta exclusiva en tienda física</strong> <span class="block md:inline">(Perú 235, Asunción).</span></span>
-          </a>
+          <h1>Sweet Dog Asunción</h1>
+          <p class="lead">Aplicación práctica de recomendaciones actuales de diseño web, branding y UX en <strong>www.sweetdog.com.py</strong> bajo el propósito: <em>«Donde tu mascota es parte de la familia»</em>.</p>
+          <div class="grid-3">
+            <div class="metric blue"><strong>+5.000</strong><span>Pacientes felices</span></div>
+            <div class="metric"><strong>9</strong><span>Especialidades</span></div>
+            <div class="metric blue"><strong>4,9 ★</strong><span>Calificación</span></div>
+          </div>
+        </div>
+        <div class="img-box">
+          <img data-key="hero" src="hero.png" alt="Portada Sweet Dog Asunción" />
         </div>
       </div>
-    </section>
+    </div>
+    <div class="slide-footer">
+      <span>Sweet Dog — Clínica Veterinaria en Asunción</span>
+      <span>www.sweetdog.com.py</span>
+    </div>
+  </section>
 
-    <!-- Team -->
-    <section id="nosotros" aria-labelledby="equipo-title" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24">
-      <div class="mx-auto max-w-2xl text-center">
-        <p class="text-base font-bold uppercase tracking-wider text-mint-dark sm:text-lg">Nuestro equipo</p>
-        <h2 id="equipo-title" class="mt-2 text-balance font-display text-3xl font-extrabold text-navy sm:text-4xl">
-          Personas reales que cuidan de tu familia
-        </h2>
-        <p class="mt-4 text-muted">
-          Profesionales de Asunción, comprometidos con cada paciente que cruza nuestra puerta.
-        </p>
+  <!-- Diapositiva 2: Parte 1 - Paleta de Colores -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 1 · Branding y UI/UX</span>
+        <span class="slide-num">02 / 10</span>
       </div>
-
-      <div
-        id="teamCarousel"
-        class="relative mt-12"
-        role="region"
-        aria-roledescription="carousel"
-        aria-label="Carrusel del equipo de Sweet Dog"
-      >
-        <div class="-mx-2 overflow-hidden py-2 md:-mx-3">
-          <ul id="teamTrack" class="flex transition-transform duration-700 ease-in-out">
-            <li class="w-full shrink-0 px-2 md:w-1/3 md:px-3">
-              <article class="h-full overflow-hidden rounded-3xl bg-white ring-1 ring-slate-200 shadow-sm">
-                <img
-                  src="./NayeliMendoza.jpeg"
-                  alt="Retrato de Nayeli Mendoza, Recepcionista de Sweet Dog"
-                  width="1003"
-                  height="1280"
-                  loading="lazy"
-                  decoding="async"
-                  class="aspect-[4/5] w-full bg-white object-cover object-top"
-                />
-                <div class="p-6 text-center">
-                  <h3 class="font-display text-lg font-extrabold text-navy">Nayeli Mendoza</h3>
-                  <p class="mt-1 text-sm font-medium text-mint-dark">Recepcionista</p>
-                </div>
-              </article>
-            </li>
-
-            <li class="w-full shrink-0 px-2 md:w-1/3 md:px-3">
-              <article class="h-full overflow-hidden rounded-3xl bg-white ring-1 ring-slate-200 shadow-sm">
-                <img
-                  src="./PatriciaJara.jpeg"
-                  alt="Retrato de Patricia Jara, Doctora y Veterinaria de Sweet Dog"
-                  width="947"
-                  height="1280"
-                  loading="lazy"
-                  decoding="async"
-                  class="aspect-[4/5] w-full bg-white object-cover object-top"
-                />
-                <div class="p-6 text-center">
-                  <h3 class="font-display text-lg font-extrabold text-navy">Patricia Jara</h3>
-                  <p class="mt-1 text-sm font-medium text-mint-dark">Doctora y Veterinaria</p>
-                </div>
-              </article>
-            </li>
-
-            <li class="w-full shrink-0 px-2 md:w-1/3 md:px-3">
-              <article class="h-full overflow-hidden rounded-3xl bg-white ring-1 ring-slate-200 shadow-sm">
-                <img
-                  src="./JoseVera.jpeg"
-                  alt="Retrato de José Vera, Peluquero y Bañador de Sweet Dog"
-                  width="894"
-                  height="1280"
-                  loading="lazy"
-                  decoding="async"
-                  class="aspect-[4/5] w-full bg-white object-cover object-top"
-                />
-                <div class="p-6 text-center">
-                  <h3 class="font-display text-lg font-extrabold text-navy">José Vera</h3>
-                  <p class="mt-1 text-sm font-medium text-mint-dark">Peluquero y Bañador</p>
-                </div>
-              </article>
-            </li>
-
-            <li class="w-full shrink-0 px-2 md:w-1/3 md:px-3">
-              <article class="h-full overflow-hidden rounded-3xl bg-white ring-1 ring-slate-200 shadow-sm">
-                <img
-                  src="./CrescenciaSamaniego.jpeg"
-                  alt="Retrato de Crescencia Samaniego, Peluquera y Bañadora de Sweet Dog"
-                  width="900"
-                  height="1280"
-                  loading="lazy"
-                  decoding="async"
-                  class="aspect-[4/5] w-full bg-white object-cover object-top"
-                />
-                <div class="p-6 text-center">
-                  <h3 class="font-display text-lg font-extrabold text-navy">Crescencia Samaniego</h3>
-                  <p class="mt-1 text-sm font-medium text-mint-dark">Peluquera y Bañadora</p>
-                </div>
-              </article>
-            </li>
-
-            <li class="w-full shrink-0 px-2 md:w-1/3 md:px-3">
-              <article class="h-full overflow-hidden rounded-3xl bg-white ring-1 ring-slate-200 shadow-sm">
-                <img
-                  src="./HectorOrtiz.jpeg"
-                  alt="Retrato de Hector Ortiz, Chofer de Sweet Dog"
-                  width="949"
-                  height="1280"
-                  loading="lazy"
-                  decoding="async"
-                  class="aspect-[4/5] w-full bg-white object-cover object-top"
-                />
-                <div class="p-6 text-center">
-                  <h3 class="font-display text-lg font-extrabold text-navy">Hector Ortiz</h3>
-                  <p class="mt-1 text-sm font-medium text-mint-dark">Chofer</p>
-                </div>
-              </article>
-            </li>
+      <h2>1. Paleta de Colores Estratégica</h2>
+      <p class="lead">Se descartaron tonos terracota y naranjas informales para adoptar una paleta clínica moderna que equilibra autoridad profesional con calidez humana.</p>
+      <div class="grid-2-equal">
+        <div class="card blue">
+          <h3>Criterio de Selección</h3>
+          <ul>
+            <li><strong>Twilight Blue (#1E3A8A):</strong> Color primario que aporta seriedad médica, higiene, autoridad profesional y estabilidad visual.</li>
+            <li><strong>Jade Green (#10B981):</strong> Color secundario quirúrgico que transmite frescura, serenidad y bienestar integral.</li>
+            <li><strong>Snow White (#F8FAFC) / Pure White (#FFFFFF):</strong> Fondos neutros para máxima luminosidad, contraste y limpieza visual.</li>
           </ul>
         </div>
-
-        <!-- Controles del carrusel -->
-        <div class="mt-8 flex items-center justify-center gap-4">
-          <button
-            id="teamPrev"
-            type="button"
-            aria-label="Ver integrante anterior"
-            class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-navy shadow-sm ring-1 ring-slate-200 transition hover:bg-navy hover:text-white active:bg-navy active:text-white focus:outline-none focus-visible:ring-4 focus-visible:ring-navy/25"
-          >
-            <i data-lucide="chevron-left" class="h-5 w-5" aria-hidden="true"></i>
-          </button>
-
-          <div id="teamDots" class="flex items-center gap-2" role="tablist" aria-label="Seleccionar integrante del equipo"></div>
-
-          <button
-            id="teamNext"
-            type="button"
-            aria-label="Ver siguiente integrante"
-            class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-navy shadow-sm ring-1 ring-slate-200 transition hover:bg-navy hover:text-white active:bg-navy active:text-white focus:outline-none focus-visible:ring-4 focus-visible:ring-navy/25"
-          >
-            <i data-lucide="chevron-right" class="h-5 w-5" aria-hidden="true"></i>
-          </button>
+        <div class="swatches">
+          <div class="swatch"><div class="swatch-bar" style="background:#1E3A8A;"></div><div class="swatch-meta"><strong>Twilight Blue</strong><br/>#1E3A8A · Primario</div></div>
+          <div class="swatch"><div class="swatch-bar" style="background:#10B981;"></div><div class="swatch-meta"><strong>Jade Green</strong><br/>#10B981 · Secundario</div></div>
+          <div class="swatch"><div class="swatch-bar" style="background:#F8FAFC;"></div><div class="swatch-meta"><strong>Snow White</strong><br/>#F8FAFC · Fondo</div></div>
+          <div class="swatch"><div class="swatch-bar" style="background:#FFFFFF; border-bottom:1px solid #E2E8F0;"></div><div class="swatch-meta"><strong>Pure White</strong><br/>#FFFFFF · Superficies</div></div>
         </div>
       </div>
-    </section>
+    </div>
+    <div class="slide-footer">
+      <span>Parte 1: Recomendaciones Empleadas</span>
+      <span>Brand Book Sweet Dog</span>
+    </div>
+  </section>
 
-    <!-- Map -->
-    <section id="ubicacion" aria-labelledby="ubicacion-title" class="bg-navy py-20 text-white sm:py-24">
-      <div class="mx-auto max-w-5xl px-4 sm:px-6">
-        <div class="mb-10 text-center">
-          <p class="text-base font-bold uppercase tracking-wider text-mint sm:text-lg">Ubicación</p>
-          <h2 id="ubicacion-title" class="mt-2 text-balance font-display text-3xl font-extrabold sm:text-4xl">
-            Encontrános en Asunción
-          </h2>
+  <!-- Diapositiva 3: Tipografía y Emblema -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 1 &amp; 2 · Identidad Visual</span>
+        <span class="slide-num">03 / 10</span>
+      </div>
+      <h2>2. Tipografía, Jerarquía y Emblema de Marca</h2>
+      <div class="grid-2-equal">
+        <div class="card blue">
+          <h3>Sistema Tipográfico (Clinical Modernism &amp; Empathetic Warmth)</h3>
+          <ul>
+            <li><strong>Nunito (Titulares H1–H3):</strong> Aporta cercanía, amabilidad y carácter accesible en encabezados principales.</li>
+            <li><strong>Inter (Cuerpo y UI):</strong> Garantiza alta legibilidad en menús, descripciones clínicas y datos operativos.</li>
+            <li><strong>Aplicación en Web:</strong> Twilight Blue domina encabezados/estructura y Jade Green destaca íconos, botones y distintivos.</li>
+          </ul>
         </div>
-
-        <div class="flex flex-col">
-          <a
-            href="https://maps.google.com/?q=Av.+Peru+235+Asuncion+Paraguay"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="group relative block min-h-[340px] sm:min-h-[400px] w-full overflow-hidden rounded-3xl ring-1 ring-white/10"
-            aria-label="Abrir ubicación de Sweet Dog en Google Maps"
-          >
-            <img
-              src="./map.png"
-              alt="Mapa de ubicación de Sweet Dog en Av. Perú 235, Asunción, Paraguay"
-              width="1505"
-              height="847"
-              loading="lazy"
-              decoding="async"
-              class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105 group-active:scale-105"
-            />
-            <span class="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-full flex-col items-center">
-              <span class="rounded-xl bg-white px-3 py-1.5 text-xs font-bold text-navy shadow-lg">Sweet Dog</span>
-              <span class="mt-1 flex h-11 w-11 items-center justify-center rounded-full bg-navy text-white shadow-lg ring-4 ring-white">
-                <i data-lucide="paw-print" class="h-5 w-5" aria-hidden="true"></i>
-              </span>
-            </span>
-            <span class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-semibold text-navy shadow-md">
-              Abrir en Google Maps <i data-lucide="external-link" class="h-3.5 w-3.5" aria-hidden="true"></i>
-            </span>
-          </a>
-
-          <div class="mt-6 grid gap-4 sm:grid-cols-2">
-            <div class="flex items-start gap-3 rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
-              <i data-lucide="map-pin" class="mt-0.5 h-5 w-5 shrink-0 text-mint" aria-hidden="true"></i>
-              <p class="text-sm text-blue-100">
-                Av. Perú 235 entre Río de Janeiro y José Berges, Asunción, Paraguay
-              </p>
-            </div>
-            <div class="flex items-start gap-3 rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
-              <i data-lucide="clock" class="mt-0.5 h-5 w-5 shrink-0 text-mint" aria-hidden="true"></i>
-              <p class="text-sm text-blue-100">
-                <strong class="font-semibold text-white">Lunes a Sábado:</strong> 07:30 a 17:00 hs<br />
-                <strong class="font-semibold text-white">Domingos:</strong> 08:00 a 12:00hs
-              </p>
-            </div>
+        <div class="card">
+          <h3>Uso del Emblema (Área de Protección ≥ 40 px)</h3>
+          <p style="font-size:0.92rem; color:var(--text-muted);">El isotipo ilustrado del perro y el gato se ubica en el encabezado respetando un margen limpio mínimo de 40 px por lado para mantener su legibilidad sin distorsión.</p>
+          <div class="logo-safe">
+            <img data-key="logo" src="Logo.png" alt="Logo Sweet Dog" />
           </div>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+    <div class="slide-footer">
+      <span>Aplicación Práctica del Brand Book</span>
+      <span>www.sweetdog.com.py</span>
+    </div>
+  </section>
 
-  <!-- Footer -->
-  <footer class="bg-navy-dark text-blue-100">
-    <div class="mx-auto grid max-w-7xl grid-cols-2 gap-10 px-4 py-14 sm:px-6 md:grid-cols-4">
-      <div class="col-span-2">
-        <div class="flex items-center gap-3">
-          <img
-            src="./Logo.png"
-            alt="Logo de Sweet Dog"
-            width="44"
-            height="44"
-            loading="lazy"
-            decoding="async"
-            class="h-11 w-11 shrink-0 rounded-full bg-white object-contain p-0.5"
-          />
-          <span class="font-display text-xl font-extrabold text-white">Sweet Dog</span>
+  <!-- Diapositiva 4: Arquitectura de Información -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 1 · Arquitectura Web</span>
+        <span class="slide-num">04 / 10</span>
+      </div>
+      <h2>3. Secciones Clave Seleccionadas e Implementadas</h2>
+      <p class="lead">Estructura enfocada exclusivamente en servicios veterinarios y operación presencial de la clínica en Asunción.</p>
+      <div class="grid-3">
+        <div class="card blue">
+          <h3>Portada &amp; Alianza</h3>
+          <ul>
+            <li><strong>Hero:</strong> Propósito, métricas de confianza y CTAs inmediatos.</li>
+            <li><strong>Medical Pröpet:</strong> Módulo superior de medicina prepaga veterinaria.</li>
+          </ul>
         </div>
-        <p class="mt-4 max-w-sm text-sm">
-          Clínica veterinaria y centro de cuidado de mascotas en el corazón de Asunción.
-        </p>
-        <div class="mt-5 flex gap-3">
-          <a
-            href="https://www.instagram.com/veterinariasweetdog"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram de Sweet Dog"
-            class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-mint active:bg-mint"
-          >
-            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="5" />
-              <circle cx="12" cy="12" r="4" />
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-            </svg>
-          </a>
-          <a
-            href="https://www.facebook.com/SweetDog.py"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook de Sweet Dog"
-            class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-mint active:bg-mint"
-          >
-            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
-              <path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4V14h2.7v8h3.4z" />
-            </svg>
-          </a>
+        <div class="card">
+          <h3>Servicios &amp; Tienda</h3>
+          <ul>
+            <li><strong>Salud &amp; Bienestar:</strong> Consultas, laboratorio &lt; 2h, estética, guardería y especialidades.</li>
+            <li><strong>Pet Shop &amp; Farmacia:</strong> Catálogo informativo sin e-commerce.</li>
+          </ul>
+        </div>
+        <div class="card blue">
+          <h3>Confianza &amp; Contacto</h3>
+          <ul>
+            <li><strong>Nuestro Equipo:</strong> Profesionales reales con nombre y rol.</li>
+            <li><strong>Ubicación &amp; Contacto:</strong> Mapa, horarios y WhatsApp directo.</li>
+          </ul>
         </div>
       </div>
+    </div>
+    <div class="slide-footer">
+      <span>Navegación Interna: Servicios · Nosotros/Equipo · Tienda Presencial · Ubicación &amp; Contacto</span>
+      <span>www.sweetdog.com.py</span>
+    </div>
+  </section>
 
-      <div>
-        <h2 class="text-sm font-semibold text-white">Navegación</h2>
-        <ul class="mt-4 space-y-2 text-sm">
-          <li><a class="hover:text-white active:text-white" href="#servicios">Servicios</a></li>
-          <li><a class="hover:text-white active:text-white" href="#nosotros">Nosotros</a></li>
-          <li><a class="hover:text-white active:text-white" href="#tienda">Tienda Presencial</a></li>
-          <li><a class="hover:text-white active:text-white" href="#ubicacion">Ubicación</a></li>
-        </ul>
+  <!-- Diapositiva 5: Alianza Medical Pröpet -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 2 · Integración Estratégica</span>
+        <span class="slide-num">05 / 10</span>
       </div>
-
-      <div>
-        <h2 class="text-sm font-semibold text-white">Contacto</h2>
-        <ul class="mt-4 space-y-2 text-sm">
-          <li>Av. Perú 235, Asunción</li>
-          <li><a class="hover:text-white active:text-white" href="tel:+595981550665">+595 981 550 665</a></li>
-          <!-- <li><a class="hover:text-white active:text-white" href="mailto:hola@sweetdog.com.py">hola@sweetdog.com.py</a></li> -->
-        </ul>
+      <h2>Alianza Estratégica: Sweet Dog × Medical Pröpet</h2>
+      <div class="grid-2">
+        <div class="card blue">
+          <h3>Módulo Superior de Alto Contraste</h3>
+          <ul>
+            <li><strong>Mensaje de Valor:</strong> Exhibe la insignia <em>Sweet Dog × Medical Pröpet</em> con la promesa clara: <strong>«Atención médica veterinaria directa sin desembolso para afiliados»</strong>.</li>
+            <li><strong>Conversión Directa:</strong> Incluye el botón <strong>«Consultar cobertura»</strong> enlazado directamente a la línea administrativa <strong>+595 976 222 300</strong>.</li>
+            <li><strong>UX no intrusiva:</strong> Destaca el beneficio sin interrumpir la navegación principal.</li>
+          </ul>
+        </div>
+        <div class="img-box contain">
+          <img data-key="alianza" src="alianza.png" alt="Alianza Sweet Dog y Medical Pröpet" />
+        </div>
       </div>
     </div>
-
-    <div class="border-t border-white/10">
-      <p class="mx-auto max-w-7xl px-4 py-5 text-xs text-blue-200/80 sm:px-6 md:text-center">
-        © 2026 Sweet Dog Clínica Veterinaria. Todos los derechos reservados.
-      </p>
+    <div class="slide-footer">
+      <span>Validación de Cobertura Medical Pröpet: +595 976 222 300</span>
+      <span>www.sweetdog.com.py</span>
     </div>
-  </footer>
+  </section>
 
-  <!-- Floating WhatsApp -->
-  <a
-    href="https://wa.me/595981550665"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Chatear por WhatsApp con Sweet Dog"
-    class="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-mint px-4 py-3.5 font-semibold text-white shadow-xl shadow-mint/30 transition hover:bg-mint-dark active:bg-mint-dark sm:px-5"
-  >
-    <svg viewBox="0 0 24 24" class="h-6 w-6" fill="currentColor" aria-hidden="true">
-      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.7-.4z" />
-    </svg>
-    <span class="hidden sm:inline">WhatsApp</span>
-  </a>
+  <!-- Diapositiva 6: Servicios Clínicos y Laboratorio -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 2 · Salud &amp; Diagnóstico</span>
+        <span class="slide-num">06 / 10</span>
+      </div>
+      <h2>Arquitectura de Servicios Médicos y Laboratorio Propio</h2>
+      <div class="grid-2-equal">
+        <div class="card blue">
+          <h3>Consultas Médicas &amp; Especialidades</h3>
+          <ul>
+            <li>Atención médica general y vacunación preventiva.</li>
+            <li>Especialidad clínica en <strong>Neurología</strong>.</li>
+            <li>Comunicación del proyecto de incorporación del próximo <strong>Hospital 24/7</strong>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Análisis Clínicos &amp; Diagnóstico (&lt; 2 Horas)</h3>
+          <ul>
+            <li><strong>Propuesta de Valor:</strong> Laboratorio propio con entrega promedio de resultados en <strong>menos de 2 horas</strong>.</li>
+            <li>Capacidad diagnóstica integral: hemogramas, bioquímica, ecografía, radiología, análisis de orina/heces y test rápidos.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Claridad Operativa y Ventajas Competitivas</span>
+      <span>www.sweetdog.com.py</span>
+    </div>
+  </section>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      if (window.lucide) {
-        window.lucide.createIcons();
-      }
+  <!-- Diapositiva 7: Estética, Guardería y Especialidades -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 2 · Bienestar Integral</span>
+        <span class="slide-num">07 / 10</span>
+      </div>
+      <h2>Estética, Guardería, Traslados y Especialidades</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Peluquería &amp; Estética Canina</h3>
+          <ul>
+            <li>Baños medicados.</li>
+            <li>Estética y corte por raza.</li>
+            <li>Cuidado especializado del pelaje.</li>
+          </ul>
+        </div>
+        <div class="card blue">
+          <h3>Guardería &amp; Transporte</h3>
+          <ul>
+            <li>Estadías seguras en guardería.</li>
+            <li>Traslados locales puerta a puerta.</li>
+            <li>Trámites y gestión documental para viajes internacionales de mascotas.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Odontología &amp; Oftalmología</h3>
+          <ul>
+            <li>Diagnóstico especializado.</li>
+            <li>Enfoque preventivo.</li>
+            <li>Cirugías especializadas en ambas áreas.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Oferta Integral de Salud y Cuidado</span>
+      <span>www.sweetdog.com.py</span>
+    </div>
+  </section>
 
-      // Activar efecto hover en tarjetas al tocar en dispositivos móviles
-      document.querySelectorAll('.touch-card').forEach((card) => {
-        let touchTimer = null;
-        card.addEventListener('touchstart', () => {
-          if (touchTimer) window.clearTimeout(touchTimer);
-          card.classList.add('is-touched');
-        }, { passive: true });
-        const clearTouch = () => {
-          if (touchTimer) window.clearTimeout(touchTimer);
-          touchTimer = window.setTimeout(() => card.classList.remove('is-touched'), 280);
+  <!-- Diapositiva 8: Pet Shop & Farmacia -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 2 · Transparencia Comercial</span>
+        <span class="slide-num">08 / 10</span>
+      </div>
+      <h2>Pet Shop &amp; Farmacia (Módulo Informativo Sin E-Commerce)</h2>
+      <div class="grid-2">
+        <div class="card blue">
+          <h3>Catálogo Presencial Sin Confusiones</h3>
+          <ul>
+            <li>Exhibición de alimentos balanceados de marcas líderes: <strong>Pro Plan</strong> y <strong>Balanced</strong>.</li>
+            <li>Disponibilidad de accesorios y medicamentos antiparasitarios de farmacia veterinaria.</li>
+            <li><strong>Aviso Explícito:</strong> <em>«Venta exclusiva en tienda física (Perú 235, Asunción)»</em>, evitando expectativas de compra en línea y dirigiendo tráfico al local.</li>
+          </ul>
+        </div>
+        <div class="img-box">
+          <img data-key="shop" src="shop.png" alt="Pet Shop y Farmacia Sweet Dog" />
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Venta Exclusiva en Tienda Física · Av. Perú 235, Asunción</span>
+      <span>www.sweetdog.com.py</span>
+    </div>
+  </section>
+
+  <!-- Diapositiva 9: Nuestro Equipo -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 2 · Factor Humano</span>
+        <span class="slide-num">09 / 10</span>
+      </div>
+      <h2>Nuestro Equipo: Personas reales que cuidan de tu familia</h2>
+      <p class="lead">Exposición transparente del personal local para afianzar el vínculo afectivo y la confianza de la comunidad de Asunción.</p>
+      <div class="grid-5">
+        <div class="team-card">
+          <img data-key="nayelimendoza" src="NayeliMendoza.jpeg" alt="Nayeli Mendoza" />
+          <h3>Nayeli Mendoza</h3>
+          <p>Recepcionista</p>
+        </div>
+        <div class="team-card">
+          <img data-key="patriciajara" src="PatriciaJara.jpeg" alt="Patricia Jara" />
+          <h3>Patricia Jara</h3>
+          <p>Doctora y Veterinaria</p>
+        </div>
+        <div class="team-card">
+          <img data-key="josevera" src="JoseVera.jpeg" alt="José Vera" />
+          <h3>José Vera</h3>
+          <p>Peluquero y Bañador</p>
+        </div>
+        <div class="team-card">
+          <img data-key="crescenciasamaniego" src="CrescenciaSamaniego.jpeg" alt="Crescencia Samaniego" />
+          <h3>Crescencia Samaniego</h3>
+          <p>Peluquera y Bañadora</p>
+        </div>
+        <div class="team-card">
+          <img data-key="hectorortiz" src="HectorOrtiz.jpeg" alt="Hector Ortiz" />
+          <h3>Hector Ortiz</h3>
+          <p>Chofer de Transporte Especializado</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Equipo Profesional en Asunción</span>
+      <span>www.sweetdog.com.py</span>
+    </div>
+  </section>
+
+  <!-- Diapositiva 10: Ubicación, Horarios y Contacto -->
+  <section class="slide">
+    <div>
+      <div class="slide-header">
+        <span class="badge">Parte 1 &amp; 2 · UX de Contacto y Conversión</span>
+        <span class="slide-num">10 / 10</span>
+      </div>
+      <h2>Ubicación, Horarios y Conversión por WhatsApp</h2>
+      <div class="grid-2">
+        <div class="card blue">
+          <h3>Accesibilidad y Canales Directos</h3>
+          <ul>
+            <li><strong>Dirección:</strong> Av. Perú 235 entre Río de Janeiro y José Berges, Asunción, Paraguay (con mapa interactivo de Google Maps).</li>
+            <li><strong>Horarios:</strong> Lunes a Sábado de 07:30 a 17:00 hs | Domingos de 08:00 a 12:00 hs.</li>
+            <li><strong>Teléfono de Contacto:</strong> +595 981 550 665</li>
+            <li><strong>Validación Medical Pröpet:</strong> +595 976 222 300</li>
+            <li><strong>WhatsApp Flotante Persistente:</strong> <strong>wa.me/595981550665</strong> para agendamiento directo desde móvil.</li>
+          </ul>
+        </div>
+        <div class="img-box">
+          <img data-key="map" src="map.png" alt="Mapa Av. Perú 235, Asunción" />
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Sweet Dog Asunción · www.sweetdog.com.py</span>
+      <span>wa.me/595981550665</span>
+    </div>
+  </section>
+
+</main>
+
+<nav class="controls">
+  <div class="controls-group">
+    <button id="prevBtn" type="button">← Anterior</button>
+    <span id="counter">1 / 10</span>
+    <button id="nextBtn" type="button">Siguiente →</button>
+  </div>
+  <div class="controls-group">
+    <input id="filePicker" type="file" multiple accept="image/*" style="display:none;" />
+    <button id="packBtn" class="secondary" type="button">Incrustar fotos y descargar 1 HTML</button>
+  </div>
+</nav>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const counter = document.getElementById('counter');
+  let current = 0;
+
+  function showSlide(index) {
+    current = Math.max(0, Math.min(slides.length - 1, index));
+    slides.forEach((s, i) => s.classList.toggle('active', i === current));
+    if (counter) counter.textContent = `${current + 1} / ${slides.length}`;
+  }
+
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  if (prevBtn) prevBtn.addEventListener('click', () => showSlide(current - 1));
+  if (nextBtn) nextBtn.addEventListener('click', () => showSlide(current + 1));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') showSlide(current + 1);
+    if (e.key === 'ArrowLeft') showSlide(current - 1);
+  });
+
+  const packBtn = document.getElementById('packBtn');
+  const filePicker = document.getElementById('filePicker');
+
+  if (packBtn && filePicker) {
+    packBtn.addEventListener('click', () => filePicker.click());
+
+    filePicker.addEventListener('change', async (e) => {
+      const files = Array.from(e.target.files);
+      if (!files.length) return;
+
+      const fileMap = {};
+      await Promise.all(files.map(file => new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const baseName = file.name.replace(/\.[^/.]+$/, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+          fileMap[baseName] = reader.result;
+          resolve();
         };
-        card.addEventListener('touchend', clearTouch, { passive: true });
-        card.addEventListener('touchcancel', clearTouch, { passive: true });
-      });
+        reader.readAsDataURL(file);
+      })));
 
-      // Carrusel del equipo (3 fotos visibles en web, 1 en mobile; desplazamiento derecha -> izquierda)
-      const carousel = document.getElementById('teamCarousel');
-      const track = document.getElementById('teamTrack');
-      const prevBtn = document.getElementById('teamPrev');
-      const nextBtn = document.getElementById('teamNext');
-      const dotsContainer = document.getElementById('teamDots');
-
-      if (!carousel || !track) return;
-
-      const originalSlides = Array.from(track.children);
-      const total = originalSlides.length;
-      const cloneCount = 3;
-
-      // Clonar los primeros 3 elementos al final para lograr un bucle infinito suave de derecha a izquierda
-      for (let i = 0; i < cloneCount; i++) {
-        const clone = originalSlides[i].cloneNode(true);
-        clone.setAttribute('aria-hidden', 'true');
-        track.appendChild(clone);
-      }
-
-      let currentIndex = 0;
-      let isAnimating = false;
-      let animFallbackTimer = null;
-      let autoPlayTimer = null;
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      const desktopQuery = window.matchMedia('(min-width: 768px)');
-      const getVisibleCount = () => (desktopQuery.matches ? 3 : 1);
-
-      function clearAnimLock() {
-        if (animFallbackTimer) {
-          window.clearTimeout(animFallbackTimer);
-          animFallbackTimer = null;
-        }
-        isAnimating = false;
-      }
-
-      function armAnimLock() {
-        isAnimating = true;
-        if (animFallbackTimer) window.clearTimeout(animFallbackTimer);
-        animFallbackTimer = window.setTimeout(() => {
-          if (currentIndex >= total) {
-            currentIndex = currentIndex % total;
-            applyTransform(false);
-          }
-          clearAnimLock();
-        }, 800);
-      }
-
-      // Crear indicadores de paginación
-      const dots = originalSlides.map((_, idx) => {
-        const dot = document.createElement('button');
-        dot.type = 'button';
-        dot.setAttribute('role', 'tab');
-        dot.setAttribute('aria-label', `Ir al integrante ${idx + 1}`);
-        dot.className = 'h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-navy';
-        dot.addEventListener('click', () => {
-          goToSlide(idx);
-          restartAutoPlay();
-        });
-        dotsContainer.appendChild(dot);
-        return dot;
-      });
-
-      function updateDots() {
-        const active = ((currentIndex % total) + total) % total;
-        dots.forEach((dot, idx) => {
-          const isActive = idx === active;
-          dot.setAttribute('aria-selected', String(isActive));
-          dot.className = isActive
-            ? 'h-2.5 w-7 rounded-full bg-navy transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-navy'
-            : 'h-2.5 w-2.5 rounded-full bg-slate-300 transition-all duration-300 hover:bg-navy/50 active:bg-navy/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-navy';
-        });
-      }
-
-      function applyTransform(withTransition = true) {
-        const stepPercent = 100 / getVisibleCount();
-        track.style.transition = withTransition ? 'transform 700ms ease-in-out' : 'none';
-        track.style.transform = `translateX(-${currentIndex * stepPercent}%)`;
-        updateDots();
-      }
-
-      function goToSlide(index) {
-        if (isAnimating || index === currentIndex) return;
-        armAnimLock();
-        currentIndex = index;
-        applyTransform(true);
-      }
-
-      function nextSlide() {
-        if (isAnimating) return;
-        armAnimLock();
-        currentIndex += 1;
-        applyTransform(true);
-      }
-
-      function prevSlide() {
-        if (isAnimating) return;
-        armAnimLock();
-        if (currentIndex === 0) {
-          currentIndex = total;
-          applyTransform(false);
-          // Forzar reflow antes de animar hacia atrás
-          void track.offsetWidth;
-        }
-        currentIndex -= 1;
-        applyTransform(true);
-      }
-
-      track.addEventListener('transitionend', (e) => {
-        if (e.target !== track) return;
-        if (currentIndex >= total) {
-          currentIndex = currentIndex % total;
-          applyTransform(false);
-        }
-        clearAnimLock();
-      });
-
-      document.addEventListener('visibilitychange', () => {
-        if (document.hidden) {
-          stopAutoPlay();
-          clearAnimLock();
-        } else {
-          if (currentIndex >= total) {
-            currentIndex = currentIndex % total;
-            applyTransform(false);
-          }
-          startAutoPlay();
+      let matched = 0;
+      document.querySelectorAll('img[data-key]').forEach(img => {
+        const key = img.getAttribute('data-key').toLowerCase();
+        if (fileMap[key]) {
+          img.src = fileMap[key];
+          matched++;
         }
       });
 
-      function startAutoPlay() {
-        if (prefersReducedMotion) return;
-        stopAutoPlay();
-        autoPlayTimer = window.setInterval(nextSlide, 1750);
-      }
+      const clone = document.documentElement.cloneNode(true);
+      const cPack = clone.querySelector('#packBtn');
+      const cPicker = clone.querySelector('#filePicker');
+      if (cPack) cPack.remove();
+      if (cPicker) cPicker.remove();
 
-      function stopAutoPlay() {
-        if (autoPlayTimer) {
-          window.clearInterval(autoPlayTimer);
-          autoPlayTimer = null;
-        }
-      }
+      const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'SweetDog-Presentacion-Final.html';
+      a.click();
+      URL.revokeObjectURL(a.href);
 
-      function restartAutoPlay() {
-        stopAutoPlay();
-        startAutoPlay();
-      }
-
-      prevBtn.addEventListener('click', () => {
-        prevSlide();
-        restartAutoPlay();
-      });
-
-      nextBtn.addEventListener('click', () => {
-        nextSlide();
-        restartAutoPlay();
-      });
-
-      carousel.addEventListener('mouseenter', stopAutoPlay);
-      carousel.addEventListener('mouseleave', startAutoPlay);
-      carousel.addEventListener('focusin', stopAutoPlay);
-      carousel.addEventListener('focusout', startAutoPlay);
-
-      // Soporte táctil (swipe) para dispositivos móviles
-      let touchStartX = 0;
-      carousel.addEventListener('touchstart', (e) => {
-        touchStartX = e.changedTouches[0].clientX;
-        stopAutoPlay();
-      }, { passive: true });
-
-      carousel.addEventListener('touchend', (e) => {
-        const deltaX = e.changedTouches[0].clientX - touchStartX;
-        if (Math.abs(deltaX) > 40) {
-          if (deltaX < 0) nextSlide();
-          else prevSlide();
-        }
-        startAutoPlay();
-      }, { passive: true });
-
-      window.addEventListener('resize', () => {
-        applyTransform(false);
-      });
-
-      applyTransform(false);
-      startAutoPlay();
+      alert(`Listo: se incrustaron ${matched} imágenes y se descargó SweetDog-Presentacion-Final.html.`);
     });
-  </script>
+  }
+</script>
 </body>
 </html>
